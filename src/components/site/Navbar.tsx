@@ -9,6 +9,7 @@ const links = [
   { href: "#journey", label: "رحلتي" },
   { href: "#services", label: "خدماتي" },
   { href: "#certificates", label: "شهاداتي" },
+  { href: "#reviews", label: "ريفيو" },
 ];
 
 export function Navbar() {

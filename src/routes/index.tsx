@@ -7,6 +7,7 @@ import { About } from "@/components/site/About";
 import { Journey } from "@/components/site/Journey";
 import { Services } from "@/components/site/Services";
 import { Certificates } from "@/components/site/Certificates";
+import { Reviews } from "@/components/site/Reviews";
 import { Contact, Footer } from "@/components/site/Contact";
 import { PROFILE_NAME } from "@/lib/profile";
 
@@ -64,6 +65,7 @@ function Index() {
         <Journey />
         <Services />
         <Certificates />
+        <Reviews />
         <Contact />
       </main>
       <Footer />
